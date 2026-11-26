@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cofre Secreto</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <p class="selo">DESAFIO DE SEGURANÇA</p>
+
+            <h1>Cofre Secreto</h1>
+
+            <p class="descricao">
+                Descubra a senha secreta entre 1 e 50!
+            </p>
+        </header>
+
+        <section class="cartao">
+
+            <div class="cofre">
+                <img
+                    src="imagens/cofrefechado.png"
+                    id="imagemCofre"
+                    alt="Cofre fechado"
+                >
+            </div>
+
+            <div class="area-jogo">
+
+                <label for="senha">
+                    Digite um número de 1 a 50:
+                </label>
+
+                <input
+                    type="number"
+                    id="senha"
+                    min="1"
+                    max="50"
+                    step="1"
+                    placeholder="Ex.: 25"
+                >
+
+                <button id="verificar" type="button">
+                    Tentar abrir
+                </button>
+
+                <p id="mensagem" class="mensagem">
+                    O cofre está bloqueado. Boa sorte!
+                </p>
+
+                <div class="placar">
+
+                    <p>
+                        Tentativas:
+                        <strong id="contador">0</strong> / 7
+                    </p>
+
+                    <p>
+                        Restantes:
+                        <strong id="restantes">7</strong>
+                    </p>
+
+                </div>
+
+                <p id="alerta" class="alerta">
+                    Atenção: restam apenas 2 tentativas!
+                </p>
+
+                <button id="reiniciar" class="botao-secundario">
+                    Reiniciar jogo
+                </button>
+
+            </div>
+
+        </section>
+
+        <footer>
+            Use as dicas para encontrar a senha. Boa sorte!
+        </footer>
+
+    </main>
+
+
+    <!-- CAIXA DE SUCESSO -->
+
+    <div class="overview" id="overview" hidden>
+
+        <div class="popup">
+
+            <div class="check">✓</div>
+
+            <h2 id="tituloPopup">Cofre desbloqueado!</h2>
+
+            <p>
+                Parabéns! Você descobriu a senha secreta.
+            </p>
+
+            <p id="resultado"></p>
+
+            <button id="jogarNovamente">
+                Jogar novamente
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
